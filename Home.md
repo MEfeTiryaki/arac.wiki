@@ -1,1 +1,1 @@
-Welcome to the arac wiki!
+Arac wiki betine hoş geldiniz.
