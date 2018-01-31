@@ -4,10 +4,13 @@
 * Başlatıcı : launcher
 * Bağlantı : link
 * Bildiri : manifest
-* Bellek : repository
 * Benzetim : simulation
 * Betik : script
+* Bohça : package
+    * yazılım bohçası : software package
+    * veri bohçası : data package
 * Dizge : system
+    * İşletim Dizgesi : operating system
 * Derge : program
 * Dermele-mek : compile 
 * Derleyici : compiler 
@@ -20,18 +23,22 @@
 * Güdüm : control
 * Güdümcü : controller
 * İleti : message
+* Katkıcı : contributor 
 * Kalıtım : inheratence
 * Kestirim : estimation
     * Durum Kestirimi : state estimation
 * Kestirimci : estimator
     * Durum Kestirimci : state estimator
 * Kulman : robot
+    * Ersi Kulman : android
 * Kulmansı : robotic
+    * Kulmansı kol : robotic arm 
+    * Kulmansı Cerrahi : robotic surgery
 * Özişler : automatic
 * Özgüdüm : autonomous
+* Saklantı : repository
 * Sürücü : driver
 * Taslam : model
 * Yayınla-mak : publish
 
-#### Eksiler
-package 
+#### Eksiler 
