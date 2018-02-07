@@ -23,7 +23,10 @@ Then
 ```sh
  mkdir ~/git
  cd ~/git
- git clone "repo_link_here"
+*** Yüklenecek tüm repolar
+- git clone "repo_link_here"
+- git clone https://bitbucket.org/leggedrobotics/any_common.git
+
  cd ~
  mkdir catkin_ws
  mkdir catkin_ws/src
