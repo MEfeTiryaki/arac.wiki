@@ -14,7 +14,8 @@
 * mkdir catkin_ws/src
 * cd catkin_ws/src
 * ln -sn ~/git/arac ./
-
+* cd ..
+* "catkin build arac"
 ### SSH ile belge çekme
 
 ## Catkin tools
