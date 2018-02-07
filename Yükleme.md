@@ -20,14 +20,22 @@ Then
 
 ## Github 
 ### Git nasıl kullanılır
-* "~/git" klasör oluşturun. 
-* git clone ile repo'yu "~/git" içine çek
-* mkdir catkin_ws
-* mkdir catkin_ws/src
-* cd catkin_ws/src
-* ln -sn ~/git/arac ./
-* cd ~/catkin_ws
-* "catkin build arac"
+```sh
+ mkdir ~/git
+ cd ~/git
+ git clone "repo_link_here"
+ cd ~
+ mkdir catkin_ws
+ mkdir catkin_ws/src
+ 
+ ln -sn ~/git/arac ./
+ 
+ cd ~/catkin_ws
+
+ catkin init
+ catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release
+ catkin build arac"
+```
 
 ### SSH ile belge çekme
 
