@@ -8,6 +8,12 @@
 
 ## Github 
 ### Git nasıl kullanılır
+* "~/git" klasör oluşturun. 
+* git clone ile repo'yu "~/git" içine çek
+* mkdir catkin_ws
+* mkdir catkin_ws/src
+* cd catkin_ws/src
+* ln -sn ~/git/arac ./
 
 ### SSH ile belge çekme
 
