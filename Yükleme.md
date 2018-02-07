@@ -7,14 +7,16 @@
 ## Gazebo 
 
 ## Catkin tools
-Catkin tools eğitselleri ve yükleme kılavuzu https://catkin-tools.readthedocs.io/en/latest/installing.html
-* sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" > /etc/apt/sources.list.d/ros-latest.list'
-* wget http://packages.ros.org/ros.key -O - | sudo apt-key add 
-
+Catkin tools eğitselleri ve yükleme [kılavuzu]("https://catkin-tools.readthedocs.io/en/latest/installing.html")
+```sh
+ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" > /etc/apt/sources.list.d/ros-latest.list'
+ wget http://packages.ros.org/ros.key -O - | sudo apt-key add 
+```
 Then
+```sh
 * sudo apt-get update
 * sudo apt-get install python-catkin-tools
-
+```
 
 ## Github 
 ### Git nasıl kullanılır
