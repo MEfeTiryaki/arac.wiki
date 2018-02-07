@@ -32,6 +32,7 @@ Then
  
  cd ~/catkin_ws
 
+ source /opt/ros/kinetic/setup.bash
  catkin init
  catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release
  catkin build arac"
