@@ -39,6 +39,16 @@ Then
  catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release
  catkin build arac"
 ```
+Bazı kullanışlı git komutlarını aşağıda verilmiştir.
+
+```sh
+catkin clean "package"
+```
+
+```sh
+catkin build "package" --no-dep
+```
+
 
 ## Benzetimi döndürme
 ```sh
