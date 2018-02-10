@@ -23,6 +23,34 @@ Yukarıdakileri çalıştıktan sonra apt_get install ile catkin_tools'u yükley
 * sudo apt-get update
 * sudo apt-get install python-catkin-tools
 ```
+### Catkin tools nasıl kullanılır
+Catkin çalışma ortamınızı oluşturunuz. Biz burada catkin_ws adını verdik ama siz başka ad koyabilirsiniz. Çoğunlukla birden fazla proje üzerinde çalışırken her biri için ayrı çalışma ortamınızın olmasının yararı var.
+```sh
+ cd ~
+ mkdir catkin_ws
+ mkdir catkin_ws/src
+```
+Kolay bir başlangıç olması için öncelikle doğrudan catkin'i başlatacağız. Aşağıda daha ileri düzeyler için açıklama var.
+```sh
+catkin init 
+```
+Bu kod ile build,devel ve log diye 3 tane yeni klasör catkin_ws içinde belirmiş olmalı. Şimdi catkin düzenini ayarlamamaız gerekli.
+```sh
+catkin config 
+```
+yazarak Catkin şuanki düzenini göre bilirsiniz. Burada önemli başlıklar, Profile : default , Extending: /opt/ros/kinetic, Source Space: /home/"user"/catkin_ws/src , Log/Build/Devel/Install Space, Additional CMake Args. Bir öncelikle sonuncuyu değiştireceğiz. 
+```sh
+catkin config -DCMAKE_BUILD_TYPE=Release -G"Eclipse CDT4 - Unix Makefiles" -DCMAKE_CXX_COMPILER_ARG1=-std=c++11
+```
+Release moduna ayarladığımız için dergelerimiz derlendiğinde daha az yer tutacak ve derleme süreci biraz daha kısa sürecek. Ancak, dergemizde yanlışlık varsa, bunu bulmamız biraz daha zor olacaktır. ikinci bir seçenek olarak şunu da kullanabilirsiniz. 
+```sh
+catkin config -DCMAKE_BUILD_TYPE=Debug -G"Eclipse CDT4 - Unix Makefiles" -DCMAKE_CXX_COMPILER_ARG1=-std=c++11
+```
+Bu düzen daha çok bellek kullanıcak ve dergenin derlenmesi daha uzun sürecektir. Ancak, derge dönerken oluşan hataları göre bileceksiniz .
+
+ 
+Profile kullanımı.
+....
 
 ## Github 
 ### Git nasıl kullanılır
@@ -34,12 +62,6 @@ Yüklenecek tüm repolar
 ```sh
 - git clone "repo_link_here"
 - git clone https://bitbucket.org/leggedrobotics/any_common.git
-```
-Ardından catkin çalışma ortamınızı oluşturunuz. Biz burada catkin_ws adını verdik ama siz başka ad koyabilirsiniz. Çoğunlukla birden fazla proje üzerinde çalışırken her biri için ayrı çalışma ortamınızın olmasının yararı var.
-```sh
- cd ~
- mkdir catkin_ws
- mkdir catkin_ws/src
 ```
 ilgili boğçaları çalışma ortamınızın kaynaklarına(src) ekleyin 
 ```sh
