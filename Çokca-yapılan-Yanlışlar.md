@@ -7,7 +7,7 @@ hpp betiğinizde bulunan bir değişkenin cpp dosyasında gözükmüyorsa
 ```
 gibi bir hata alıyorsanız. İşlevin başında tür adını eklemeyi unutmuş olabilirsiniz.
 ```c++
-int _TÜRADI_::işlev(){
+int **TÜRADI**::işlev(){
   return 0_;
 }
 ```
