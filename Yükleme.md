@@ -45,6 +45,7 @@ catkin config -DCMAKE_BUILD_TYPE=Release -G"Eclipse CDT4 - Unix Makefiles" -DCMA
 Release moduna ayarladığımız için dergelerimiz derlendiğinde daha az yer tutacak ve derleme süreci biraz daha kısa sürecek. Ancak, dergemizde yanlışlık varsa, bunu bulmamız biraz daha zor olacaktır. ikinci bir seçenek olarak şunu da kullanabilirsiniz. 
 ```sh
 catkin config -DCMAKE_BUILD_TYPE=Debug -G"Eclipse CDT4 - Unix Makefiles" -DCMAKE_CXX_COMPILER_ARG1=-std=c++11
+catkin config --init -x _debug
 ```
 Bu düzen daha çok bellek kullanıcak ve dergenin derlenmesi daha uzun sürecektir. Ancak, derge dönerken oluşan hataları göre bileceksiniz .
 
