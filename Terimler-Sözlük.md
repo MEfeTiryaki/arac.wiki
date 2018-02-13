@@ -41,6 +41,8 @@
 * Sürücü : driver
 * Taslam : model
 * Yayınla-mak : publish
+* Yordam : method
+* [Yordamlık](http://www.tdk.gov.tr/index.php?option=com_bts&view=bts&kategori1=veritbn&kelimesec=349271) : library 
 
 #### Eksikler 
 yaw : sapma
