@@ -47,5 +47,9 @@
 #### Eksikler 
 yaw : sapma
 roll : yatma
-pitch : ??yunuslama??
+pitch : ??yunuslama?? [Eğiklik?]
+Kullanım itibariyle:
+yaw angle: sapma açısı
+roll angle: yatma [yatım?] açısı
+pitch angle : eğiklik açısı
 klavye
