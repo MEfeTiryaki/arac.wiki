@@ -123,3 +123,6 @@ Kullanım itibariyle:
 * roll angle: yatma [**yatım?**] açısı
 * pitch angle : eğiklik açısı
 * klavye 
+
+* torque = buru ? 
+* force = erk ? 
