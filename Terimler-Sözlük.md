@@ -29,6 +29,7 @@
     * Durum Kestirimi : state estimation
 * Kestirimci : estimator
     * Durum Kestirimci : state estimator
+* Kip : module
 * Kulman : robot
     * Ersi Kulman : android
 * Kulmansı : robotic
@@ -42,3 +43,6 @@
 * Yayınla-mak : publish
 
 #### Eksiler 
+yaw : sapma
+roll : yatma
+pitch : ??yunuslama??
