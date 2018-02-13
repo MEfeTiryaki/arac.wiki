@@ -12,7 +12,7 @@
 * Dizge : system
     * İşletim Dizgesi : operating system
 * Derge : program
-* Dermele-mek : compile 
+* Derle-mek : compile 
 * Derleyici : compiler 
 * Devimsel : dynamic
 * Devinim : motion
@@ -20,8 +20,9 @@
 * Eğitsel : tutorial
 * Eklenti : plugin
 * Güd-mek : to control
-* Güdüm : control
-* Güdümcü : controller
+* Güdüm : control 
+* Güdümcü : controller [1]
+* Denetçi : controller [2]
 * İleti : message
 * Kalıtım : inheratence
 * Katkıcı : contributor 
