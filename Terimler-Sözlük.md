@@ -1,29 +1,66 @@
+### A
 * Algılayıcı : sensor
 * Araç : vehicle
 * Arayüz : interface
+* Arı : drone
+### B
 * Başlatıcı : launcher
 * Bağlantı : link
 * Bildiri : manifest
+* Bilişim : siber
 * Benzetim : simulation
 * Betik : script
 * Bohça : package
     * yazılım bohçası : software package
     * veri bohçası : data package
+### C
+### Ç
+* Çizelge : plan, schedule
+### D
 * Dizge : system
     * İşletim Dizgesi : operating system
+* Denetçi : supervisor
+* Denetle-mek : to control
+* Denetleyici : controller [2] alt düzey denetleme işlemi yapan yapıdır. Örneğin deviteç açısının veya hızının denetimi gibi.
 * Derge : program
 * Derle-mek : compile 
 * Derleyici : compiler 
 * Devimsel : dynamic
 * Devinim : motion
 * Deviteç : actuator
+* Döneç : rotor
+### E
 * Eğitsel : tutorial
 * Eklenti : plugin
+* Eniyileme : optimization
+* Ersi : android
+* Eşgüdüm : coordination
+* Eşgüdümlü : coordinated
+### F
+### G
+* Geribesleme : feedback
+* Gezinge : trajectory[1]
+* Gidişizi : trajectory[2]
+* Gidimizi : trajectory[3]
+     * Gidimizi izleme : trajectory tracking
+     * Gidimizi tasarımı : trajectory planing
+     * Gidimizi eniyileme : trajectory optimization
 * Güd-mek : to control
+* Güdmen : sibernet
+* Güdmenlik : sibernetics
 * Güdüm : control 
-* Güdümcü : controller [1]
-* Denetçi : controller [2]
+* Güdümcü : controller [1] üst düzeyde kulmanın kiplerinin eşgüdümlü biçimde denetimini yapılması işlemidir. Örneğin kulmanın gidişizini izlemesi için gerekli deviteç girdilerinin hesaplanması.
+### Ğ
+### H
+### I
+### İ
 * İleti : message
+* İşlem : operation,
+* İşlemle-mek : hesaplamak
+* İşlemçi : processor 
+* İzlem : strategy
+### J
+### K
 * Kalıtım : inheratence
 * Katkıcı : contributor 
 * Kestirim : estimation
@@ -36,21 +73,53 @@
 * Kulmansı : robotic
     * Kulmansı kol : robotic arm 
     * Kulmansı Cerrahi : robotic surgery
+### L
+### M
+### N
+### O
+### Ö
 * Özişler : automatic
 * Özgüdüm : autonomous
+### P
+### R
+### S
 * Saklantı : repository
+* Sayılım : Computing
+* Sayımlama : statistics
 * Sürücü : driver
+### Ş
+### T
+* Taslak : proje[1]
+* Tasarı : proje[2]
+* Tasarla-mak : projelendirmek
 * Taslam : model
+### U
+* Uygulam : teknik
+* Uygulambilim : technology
+* Uslam : strategy[2]
+### Ü
+### V
+### Y
 * Yayınla-mak : publish
-* Yordam [**Yöntem?**]: method
+* Yonga : chip
+* [Yordam](http://www.nisanyansozluk.com/?k=yordam) : [1] teknik;[bilişim]methot, örneğin class yordamı 
+    * altyordam : subroutine
 * [Yordamlık](http://www.tdk.gov.tr/index.php?option=com_bts&view=bts&kategori1=veritbn&kelimesec=349271) : library 
+* Yönbulum : navigation
+* Yönlendirmek : navigate
+* Yöntem : Method 
+* Yöneylem : operational
+* Yörünge : trajectory[4] 
+### Z
 
-#### Eksikler 
-yaw : sapma
-roll : yatma
-pitch : ??yunuslama?? [**Eğiklik?**]
+
+
+### Eksikler 
+* yaw : sapma
+* roll : yatma
+* pitch : ??yunuslama?? [**Eğiklik?**]
 Kullanım itibariyle:
-yaw angle: sapma açısı
-roll angle: yatma [**yatım?**] açısı
-pitch angle : eğiklik açısı
-klavye
+* yaw angle: sapma açısı
+* roll angle: yatma [**yatım?**] açısı
+* pitch angle : eğiklik açısı
+* klavye 
