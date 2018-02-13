@@ -42,7 +42,8 @@
 * Taslam : model
 * Yayınla-mak : publish
 
-#### Eksiler 
+#### Eksikler 
 yaw : sapma
 roll : yatma
 pitch : ??yunuslama??
+klavye
