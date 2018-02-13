@@ -23,8 +23,8 @@
 * Güdüm : control
 * Güdümcü : controller
 * İleti : message
-* Katkıcı : contributor 
 * Kalıtım : inheratence
+* Katkıcı : contributor 
 * Kestirim : estimation
     * Durum Kestirimi : state estimation
 * Kestirimci : estimator
