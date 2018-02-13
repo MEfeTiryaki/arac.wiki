@@ -41,15 +41,15 @@
 * Sürücü : driver
 * Taslam : model
 * Yayınla-mak : publish
-* Yordam : method
+* Yordam [**Yöntem?**]: method
 * [Yordamlık](http://www.tdk.gov.tr/index.php?option=com_bts&view=bts&kategori1=veritbn&kelimesec=349271) : library 
 
 #### Eksikler 
 yaw : sapma
 roll : yatma
-pitch : ??yunuslama?? [Eğiklik?]
+pitch : ??yunuslama?? [**Eğiklik?**]
 Kullanım itibariyle:
 yaw angle: sapma açısı
-roll angle: yatma [yatım?] açısı
+roll angle: yatma [**yatım?**] açısı
 pitch angle : eğiklik açısı
 klavye
