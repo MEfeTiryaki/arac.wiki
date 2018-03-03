@@ -16,7 +16,10 @@ source devel/setup.bash
 
 3. Adım
 
+```
 roslaunch arac_sim sim.launch
+
+```
 
 4. Adım
 Yeni bir terminal açın.
