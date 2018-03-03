@@ -3,7 +3,7 @@
 ```
 catkin build arac
 ```
-Not: Catkin çalışma ortamının altında herhangi bir yerden çalıştırılabilir.
+Not: Catkin çalışma ortamının altında olduğunuzdan emin olun.
 
 2. Adım 
 
